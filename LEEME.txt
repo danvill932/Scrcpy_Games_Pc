@@ -1,0 +1,283 @@
+SCRCPY GAMES PC - COMO USARLO
+=============================
+Juega los juegos de tu Android en la PC (Windows) con teclado y mouse.
+
+ANTES DE EMPEZAR (una sola vez)
+-------------------------------
+En el teléfono Android:
+ 1. Ajustes > Acerca del teléfono > toca 7 veces "Número de compilación".
+ 2. Ajustes > Opciones de desarrollador > activa "Depuración USB".
+    (En Xiaomi / Redmi / POCO activa también "Depuración USB (ajustes de seguridad)"
+     o "Instalar vía USB"; sin eso el teléfono no acepta toques desde la PC.)
+ 3. Conecta el cable USB a la PC. Cuando el teléfono pregunte
+    "¿Permitir depuración USB?", acepta (marca "Permitir siempre").
+
+En la PC:
+ 4. Instala Python desde python.org/downloads y MARCA la casilla
+    "Add python.exe to PATH". (Si ya lo tienes, sáltate esto.)
+
+USARLO
+------
+ 1. Descomprime esta carpeta y haz doble clic en  ABRIR.bat
+ 2. Recuadro "Programa de pantalla": pulsa "Descargar" (solo la primera vez).
+ 3. Recuadro "Teléfono": pulsa "Actualizar" y elige tu teléfono.
+ 4. Pulsa CONECTAR. Se abre una ventana con la pantalla del teléfono.
+ 5. Abre tu juego en el teléfono, haz clic en esa ventana y juega.
+
+USARLO SIN INSTALAR PYTHON EN OTRAS PCs (programa portable)
+-----------------------------------------------------------
+ Solo la PC donde lo creas necesita Python (una vez). Las demás no.
+ 1. Haz doble clic en  CREAR_EXE.bat  y espera 1 o 2 minutos.
+ 2. Se crea la carpeta  Scrcpy_Games_Pc_Portable  (ya incluye scrcpy si lo habías descargado).
+ 3. Copia esa carpeta a una USB o a cualquier PC con Windows y abre  ScrcpyGamesPC.exe
+ Notas:
+ - Windows puede decir "Windows protegió su PC": pulsa "Más información" y
+   luego "Ejecutar de todos modos". Pasa con casi cualquier programa casero sin firmar.
+ - Algunos antivirus se quejan de programas que leen el teclado (este lo hace
+   para jugar). Si lo bloquea, agrégalo como excepción.
+ - Algunos teléfonos necesitan su controlador USB en cada PC nueva.
+
+CONTROLES POR DEFECTO
+---------------------
+ Modo PUNTERO (al conectar):
+   Clic izquierdo y arrastrar ....... tocar / deslizar la pantalla
+   Clic derecho / clic del medio .... Atrás / Inicio
+   Esc / F2 / F3 .................... Atrás / Inicio / Apps recientes
+   W A S D .......................... joystick de movimiento
+   Barra espaciadora, Ctrl, R ....... Saltar, Agacharse, Recargar (editables)
+
+ Modo MIRA (pulsa F1 para entrar y salir; Esc también sale):
+   El mouse mueve la cámara.
+   Clic izquierdo ................... Disparar
+   Clic derecho ..................... Apuntar
+   (El cursor se oculta y queda dentro de la ventana. Para salir pulsa Esc o F1.)
+
+ Teclas especiales (todas se pueden cambiar en la pestaña "Controles", recuadro
+ "Teclas especiales": pulsa el botón y luego la tecla que quieras):
+   F1 ............................... modo mira
+   F4 ............................... activar / apagar el MODO TURBO
+   F5 ............................... activar / apagar el CONTROL DE RETROCESO
+   F6 ............................... activar / apagar la AYUDA DE PUNTERÍA
+   F7 ............................... mostrar / ocultar la RETÍCULA
+   F11 .............................. pantalla completa
+
+MODO TURBO (ráfagas)
+--------------------
+ Hace como si pulsaras el botón de disparo muy rápido sin soltarlo: sirve para
+ que las armas de un solo tiro disparen en ráfaga.
+ 1. En el recuadro "Modo turbo" marca "Turbo en el botón de disparo" y elige los
+    toques por segundo. La barra llega hasta 100. Para armas de un tiro suele bastar
+    10 a 20; con más, algunos juegos no reconocen toques tan rápidos.
+ 2. Entra al modo mira (F1) y mantén pulsado el clic izquierdo.
+ 3. En pleno juego, F4 lo activa o lo apaga.
+ El turbo se aplica al botón llamado "Disparar" (o el que lleve el clic izquierdo).
+ Si tu botón de disparo tiene otro nombre, en el editor llámalo "Disparar".
+
+FPS, PING Y TEMPERATURA
+-----------------------
+ Se ven en el recuadro "Estado del teléfono" y sobre la pantalla del juego (arriba a
+ la izquierda; se puede quitar en "Mostrar FPS, ping y temperatura").
+ - FPS: fotogramas por segundo de la imagen que llega a la PC.
+ - Ping: tiempo de respuesta entre la PC y el teléfono (cable o WiFi).
+ - Temperatura y batería: las del teléfono (la temperatura es la de la batería).
+
+CONTROL DE RETROCESO Y AYUDA DE PUNTERÍA
+----------------------------------------
+ Pestaña "Controles". Funcionan en el modo mira (F1) con el botón de disparo.
+ - Control de retroceso: mientras mantienes el disparo, la mira baja sola para
+   compensar la patada del arma. "Fuerza" de 0 a 100. Si en tu juego la mira
+   sube en vez de bajar, marca "Invertir dirección".
+ - Ayuda de puntería: baja la sensibilidad de la cámara mientras disparas o
+   apuntas (por ejemplo 60% = más lenta y precisa). No apunta sola a los enemigos.
+ Cada perfil guarda sus propios valores. Aviso: en juegos en línea, el turbo y el
+ control de retroceso pueden ser detectados y sancionados con el bloqueo de la cuenta.
+
+VIDEO MÁS FLUIDO Y MEJOR CALIDAD
+--------------------------------
+ Pestaña "Conexión", recuadro "Pantalla y rendimiento". Los botones "Ajuste rápido":
+   Menos lag ..... respuesta lo más rápida posible (imagen más ligera).
+   Equilibrado ... buena imagen y sin tirones (viene marcado).
+   Mejor calidad . resolución original y mucho bitrate (mejor imagen; conviene el cable USB).
+ Después de elegir uno, detén y pulsa CONECTAR de nuevo para que se aplique.
+ Si aún notas tirones:
+   - Sube "Suavizado" a Medio (60 ms): quita tirones y suma unos milisegundos de retraso.
+   - Baja la resolución a 1280 o el bitrate a 8.
+   - Usa cable USB (el WiFi suele dar más lag) y cierra programas pesados en la PC.
+   - Si la imagen se corta o se traba, prueba "Decodificación: Software".
+ H.265 se ve mejor, pero puede tener más retraso y no todos los teléfonos lo soportan.
+
+SENSIBILIDAD DEL MOUSE Y DPI
+----------------------------
+ Pestaña "Controles", recuadro "Sensibilidad del mouse (mira)".
+ - Si la cámara va demasiado rápida: baja "Sensibilidad horizontal" y "vertical".
+ - DPI de tu mouse: escribe o elige los DPI reales de tu mouse (en su caja, su programa o
+   su botón de DPI). Con 1600 DPI o más el mouse mueve la cámara mucho más rápido; al
+   poner sus DPI, el programa lo compensa. Si no los sabes, déjalo en 800 y baja la
+   sensibilidad hasta que se sienta bien.
+ - Los cambios se aplican al instante, también con el juego abierto.
+ - Se guardan en el perfil (la sensibilidad) y en el programa (los DPI).
+
+PC LENTA (por ejemplo con un Intel Celeron de 2 núcleos)
+-------------------------------------------------------
+ - Al abrir por primera vez, si tu PC tiene 2 núcleos o menos, el programa aplica solo el
+   ajuste "PC lenta": imagen de 1024 px, 30 FPS, 6 Mbps y sin el cuadro de FPS sobre la
+   pantalla. También está el botón "PC lenta" (Conexión > Pantalla y rendimiento).
+ - Si con ese ajuste va fluido, súbelo poco a poco: primero FPS a 45 o 60, luego
+   resolución a 1280. Si vuelve a trabarse, regresa al paso anterior.
+ - El programa descansa cuando no estás jugando (gasta casi 0 % de procesador) y usa
+   prioridad un poco más alta para que el teclado y el mouse respondan aunque la PC vaya justa.
+ - Abrir y detener ya no congela la ventana, y abre más rápido (guarda el programa ya
+   preparado y no revisa internet cada vez).
+ - Para ir aún más ligero: cierra el navegador y otros programas, desmarca la retícula
+   y el cuadro de FPS, y usa "Decodificación: Automática (GPU)" (viene así), que deja el
+   trabajo de la imagen a la tarjeta gráfica y no al procesador.
+ - 4 GB de memoria alcanzan. Si el teléfono pasa de 42 grados, la imagen también puede trabarse.
+
+SI LA IMAGEN DA TIRONES (en el menú o jugando)
+----------------------------------------------
+ Los tirones de la imagen casi nunca son de la mira: vienen del video (teléfono -> cable
+ -> PC) o de que la PC va justa de procesador. Prueba en este orden, una cosa a la vez
+ (detén y pulsa CONECTAR después de cada cambio):
+  1. "Suavizado" de la imagen en "Medio (60 ms)" (Conexión > Pantalla y rendimiento).
+  2. Desmarca "Baja latencia del codificador".
+  3. Baja el bitrate a 8 o 12 y la resolución a 1280.
+  4. Pon FPS en 30 (si 30 va fluido, tu PC o tu teléfono no sostienen 60).
+  5. Desmarca "Mostrar FPS, ping y temperatura sobre la pantalla" y la retícula
+     (son ventanas encima del juego).
+  6. Cable USB bueno y en un puerto USB directo de la PC (no en un hub). Cierra el
+     navegador y otros programas pesados.
+  7. Mira la temperatura del teléfono: si pasa de 42-45 grados, baja el rendimiento solo.
+ En el recuadro "Estado del teléfono" aparece "Estabilidad de la imagen" con los FPS mínimo
+ y promedio de los últimos 30 segundos: si el mínimo es mucho menor que el promedio, la
+ imagen se está trabando; si siempre ves 60, el problema es otro.
+ El programa ya gasta muy poco procesador: en reposo casi 0 %, y solo usa el mouse directo
+ mientras estás en modo mira.
+
+MIRA FLUIDA Y SIN ACELERACIÓN
+-----------------------------
+ - El movimiento del mouse se pasa al teléfono 1 a 1 (lineal): si mueves el doble, la
+   mira recorre el doble. El programa no aplica ninguna aceleración. Si aun así sientes
+   que se acelera, casi siempre es el propio juego: busca en los ajustes del juego
+   opciones como "aceleración de cámara" o "suavizado de cámara" y apágalas.
+ - "Suavizado de la mira" (Controles > Sensibilidad del mouse): reparte cada movimiento en
+   varios envíos seguidos para que no vaya a tirones. NO cambia la distancia que recorre la
+   mira. 20 viene por defecto; sube a 40-60 si aún notas escalones y bájalo a 0 si prefieres
+   la respuesta más directa posible.
+ - La mira se envía unas 250 veces por segundo con un reloj preciso.
+ - Una parte del retraso viene de la imagen (el teléfono la envía a la PC). Para
+   reducirlo: botón "Menos lag", "Suavizado" de la imagen en "Ninguno" y la casilla
+   "Baja latencia del codificador". Usa cable USB. Aunque se parece mucho a una app que
+   corre dentro del teléfono, siempre habrá un poco más de retraso porque la imagen
+   pasa por la PC.
+
+SI LA MIRA DA SALTOS O NO PUEDES APUNTAR CON PRECISIÓN
+-----------------------------------------------------
+ En "Controles" > "Sensibilidad del mouse (mira)":
+ - "Mantener el dedo de la cámara apoyado": viene marcado. El dedo queda siempre
+   puesto en la pantalla del teléfono mientras estés en modo mira, así los
+   movimientos pequeños responden al instante (antes, cada vez que parabas, el
+   dedo se levantaba y el juego ignoraba los primeros movimientos, y luego saltaba).
+ - "Evitar saltos al empezar a mover la cámara": viene marcado. Quita la "zona
+   muerta" que tienen muchos juegos al empezar a deslizar.
+ - "Área de la cámara": cuanto más grande, menos veces tiene que reiniciarse el dedo.
+ - Baja la sensibilidad si aún pasas de largo, y revisa los DPI de tu mouse.
+ - El punto donde se apoya el dedo se mueve en el editor de botones (cuadro amarillo):
+   ponlo en una zona libre de la pantalla del juego, lejos de otros botones.
+ - Al abrir el programa, los mensajes deben decir "Mira: mouse directo activado".
+   Si dice "no disponible", el movimiento será menos fino.
+
+RETÍCULA (mira en pantalla)
+---------------------------
+ Pestaña "Retícula". Marca "Mostrar la retícula" y personaliza: estilo (cruz, punto,
+ círculo...), color (7 colores o "Otro color..."), tamaño, grosor, hueco en el centro y
+ posición (muévela si la mira de tu juego no está justo en el centro). Se guarda por perfil.
+ Se activa o apaga también con F7.
+
+PANTALLA COMPLETA Y SIN BORDES NEGROS
+-------------------------------------
+ - F11 (o el botón "Pantalla completa") entra y sale. También puedes marcar
+   "Abrir en pantalla completa" antes de conectar.
+ - Los bordes negros salen porque el teléfono y tu monitor tienen formas distintas.
+   "Rellenar la pantalla sin bordes negros" (pestaña "Conexión", ahora viene marcado): mientras
+   juegas, el programa cambia la resolución del teléfono para que tenga la forma de
+   tu monitor, y al detener la devuelve a como estaba. Úsalo con pantalla completa.
+ - Si algún día el teléfono se quedara con la resolución cambiada (por ejemplo, se
+   cerró el programa de golpe), se restaura sola la próxima vez que lo conectes, o
+   pulsa "Restaurar resolución" en el recuadro "Teléfono".
+
+COLOCAR LOS BOTONES EN TU JUEGO (editor)
+----------------------------------------
+ 1. Abre el juego en el teléfono, en horizontal, con el cable puesto.
+ 2. En "Teclado y mouse" pulsa "Perfil nuevo" y ponle el nombre del juego
+    (o "Editar botones" para cambiar el perfil actual).
+ 3. En el editor pulsa "Capturar pantalla del teléfono".
+ 4. Arrastra el círculo azul (joystick) a donde está el joystick del juego,
+    el cuadro amarillo a la zona de la cámara, y cada botón a su lugar.
+ 5. TAMAÑO: elige un elemento y mueve la barra "Tamaño".
+    Para cambiar una tecla: elige el botón, pulsa "Cambiar tecla o botón del mouse"
+    y presiona la tecla que quieras.
+ 6. En el editor también están "Disparo rápido" (turbo de ese botón) y la
+    "Sensibilidad de la cámara" (horizontal y vertical).
+ 7. "Guardar y cerrar". Cada juego puede tener su propio perfil.
+
+SI ALGO FALLA
+-------------
+ - Lee el recuadro negro de abajo de la ventana: dice qué pasó.
+ - Si F1 o el teclado no responden: haz clic dentro de la ventana del teléfono primero.
+   En los mensajes (recuadro negro) aparece "Mira: mouse directo activado" y, si el lector
+   de teclado se detiene, "el lector de teclado se detuvo... Reiniciándolo".
+ - Si el teclado no hace nada: marca "Mostrar las teclas detectadas en los
+   mensajes (diagnóstico)", conecta, haz clic en la ventana del teléfono y pulsa
+   W, A, S, D. Cada tecla dice qué hizo o por qué se ignoró. Mándame esos mensajes.
+ - "No veo ningún teléfono": revisa el cable (que sea de datos) y la depuración USB.
+ - El teléfono dice "unauthorized": acepta el aviso en la pantalla del teléfono.
+ - Los toques no hacen nada en un Xiaomi/Redmi/POCO: activa
+   "Depuración USB (ajustes de seguridad)".
+ - No uses Ctrl derecho: el programa lo usa para la pantalla completa.
+ - Si hay bordes negros pequeños en ventana: es normal, la ventana conserva la
+   forma del teléfono. Usa pantalla completa con "Rellenar" marcado.
+ - La cámara va muy rápida o lenta: ajusta la sensibilidad en el editor.
+ - Si hay retraso, baja "Calidad" a 1024 o 800.
+ - Si el cursor se queda invisible al cerrar mal el programa, ábrelo y ciérralo de nuevo.
+ - Los juegos con anti-trampas pueden bloquear la depuración USB.
+
+
+PC MUY LENTA (1 GB de RAM, p. ej. Pentium D)
+--------------------------------------------
+ El programa detecta solo el nivel de tu PC al abrirlo (según RAM y núcleos) y pone
+ valores livianos: 800 px, 30 FPS, 4 Mbps, sin audio ni cuadro de FPS, decodificación
+ por software y render por software. Si va fluido, puedes subir la resolución en Conexión.
+ Si ya usabas una versión anterior, la primera vez se reinician la calidad, FPS, bitrate,
+ audio y decodificación para tomar estos valores; luego se respetan tus cambios.
+ Si va lento: baja a 640 px o 24 FPS, o baja el bitrate a 2 o 3 Mbps.
+
+
+LINUX (Ubuntu / Mint / Debian)
+------------------------------
+ Requisito: sesion X11 (Xorg). La mira NO funciona en Wayland, porque Wayland no deja que
+ un programa vea ni mueva el mouse de otra ventana. En Ubuntu, en la pantalla de login,
+ elige "Ubuntu on Xorg" (o "Xorg" / "X11") antes de entrar.
+
+ 1. Instala las dependencias:
+      sudo apt install python3-tk python3-pynput scrcpy adb
+ 2. En la carpeta del programa:
+      chmod +x ABRIR.sh
+      ./ABRIR.sh
+
+ Notas:
+ - scrcpy y adb se instalan con apt; el boton "Descargar scrcpy" es solo para Windows.
+ - El cursor no se oculta ni se confina en Linux; el programa lo recentra solo al apuntar.
+ - Si la mira no detecta la ventana, revisa que la sesion sea X11 (echo $XDG_SESSION_TYPE debe decir x11).
+
+
+WINDOWS 7 (sin probar en tu equipo todavia)
+-------------------------------------------
+ - Windows 7 necesita Python 3.8: es la ultima version que lo soporta (3.9 y superiores no).
+   Descargala de python.org/downloads (busca la 3.8) y marca "Add python.exe to PATH".
+   ABRIR.bat instala pynput solo; si pip muestra error con pynput, pide ayuda con el mensaje.
+ - Windows 7 debe estar con Service Pack 1 y actualizaciones al dia.
+ - La ultima version de scrcpy puede no abrir en Windows 7, por eso el programa baja una
+   version fijada (SCRCPY_WIN7_TAG en scrcpy_games_pc.py). Si no abre, cambia ese numero por
+   otra version de github.com/Genymobile/scrcpy/releases y vuelve a presionar "Descargar scrcpy".
+ - Si el boton de descarga falla en Windows 7, copia la carpeta scrcpy (scrcpy.exe, adb.exe y
+   scrcpy-server) desde otra PC con la misma version, dentro de la carpeta del programa.

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Compilación (PyInstaller / Inno Setup)
+build/
+dist/
+*.spec
+instalador_salida/
+
+# Herramientas que se descargan o se copian aparte (no se suben: tienen licencia propia)
+scrcpy/*.exe
+scrcpy/*.dll
+scrcpy/scrcpy-server*
+scrcpy/*.jar
+
+# Datos personales del usuario
+ajustes.json
+perfiles/
+resolucion_pendiente.json

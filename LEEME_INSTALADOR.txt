@@ -1,0 +1,12 @@
+COMO CREAR EL INSTALADOR (en una PC con Windows)
+
+1. Instala Python (cualquier version de 3.8 a 3.14 sirve para Windows 10/11). Marca "Add Python to PATH".
+   Para la version que corre en Windows 7 necesitas Python 3.8 exacto; con 3.9 o mas nuevo no sale para Windows 7.
+2. Instala Inno Setup 6 (gratis, jrsoftware.org). Es opcional: sin el, se crea solo el programa.
+3. Pon scrcpy (win64) dentro de la carpeta "scrcpy" (ver scrcpy\LEER_PRIMERO.txt).
+4. Doble clic en CREAR_INSTALADOR.bat.
+5. El instalador queda en instalador_salida\ScrcpyGamesPC_Instalar.exe.
+   Ese es el unico archivo que le das a la otra persona. Se instala sin administrador
+   y crea su acceso directo. Trae scrcpy y adb incluidos.
+
+Nota: ABRIR.bat y CREAR_EXE.bat del proyecto original siguen sirviendo para probar en tu PC.

@@ -1,0 +1,12 @@
+Pon aqui las herramientas de scrcpy para Windows (64 bits), antes de compilar:
+
+  scrcpy.exe
+  adb.exe
+  AdbWinApi.dll
+  AdbWinUsbApi.dll
+  scrcpy-server
+  y todos los .dll que venian en la misma carpeta de scrcpy
+
+Descargalas de: https://github.com/Genymobile/scrcpy/releases  (scrcpy-win64-vX.Y.zip)
+Copia TODO el contenido de esa carpeta aqui, en esta carpeta "scrcpy".
+Despues ejecuta CREAR_INSTALADOR.bat.
