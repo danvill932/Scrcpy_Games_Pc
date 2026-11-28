@@ -30,6 +30,14 @@ Solo con X11 (no Wayland). Instala scrcpy, adb, tkinter y pynput, y abre con `AB
 
 Si te sirve, puedes donar en PayPal: https://www.paypal.com/paypalme/danvill5
 
-## Créditos
+## Licencia
 
-scrcpy es de Genymobile y tiene su propia licencia (Apache 2.0). Este proyecto no incluye sus archivos.
+Este proyecto es de uso libre bajo la [licencia MIT](LICENSE).
+
+## Créditos y terceros
+
+Este proyecto usa herramientas de terceros, cada una con su propia licencia. No se incluyen sus archivos en el repositorio.
+
+- **[scrcpy](https://github.com/Genymobile/scrcpy)** de Genymobile, licencia Apache 2.0. Muestra la pantalla del teléfono. Si distribuyes scrcpy junto con este programa, incluye su archivo `LICENSE.txt`.
+- **adb** (Android Debug Bridge), de Google, parte de Android SDK Platform-Tools, licencia Apache 2.0. Se comunica con el teléfono.
+- **[pynput](https://github.com/moses-palmer/pynput)**, licencia LGPL-3.0. Captura el teclado y el mouse.
