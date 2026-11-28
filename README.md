@@ -32,7 +32,7 @@ Si te sirve, puedes donar en PayPal: https://www.paypal.com/paypalme/danvill5
 
 ## Licencia
 
-Este proyecto es de uso libre bajo la [licencia MIT](LICENSE).
+Este proyecto es de **uso no comercial**: puedes usarlo, copiarlo y modificarlo, pero no venderlo ni cobrar por él. Ver [LICENSE](LICENSE). Las donaciones voluntarias son bienvenidas.
 
 ## Créditos y terceros
 
